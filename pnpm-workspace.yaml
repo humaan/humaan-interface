@@ -20,6 +20,14 @@ minimumReleaseAgeExclude:
   - '@next/swc-win32-x64-msvc@16.3.6 || 16.3.8 || 16.4.1 || 16.5.2'
   - eslint-config-next@16.3.6 || 16.3.8 || 16.4.1 || 16.5.2
   - next@16.3.6 || 16.3.8 || 16.4.1 || 16.5.2
+  - '@payloadcms/db-mongodb@3.97.0'
+  - '@payloadcms/graphql@3.97.0'
+  - '@payloadcms/next@3.97.0'
+  - '@payloadcms/plugin-cloud-storage@3.97.0'
+  - '@payloadcms/translations@3.97.0'
+  - '@payloadcms/typescript-plugin@3.97.0'
+  - '@payloadcms/ui@3.97.0'
+  - payload@3.97.0
 overrides:
   dompurify@<3.3.2: ^3.3.2
   dompurify@<3.4.0: ^3.4.0
