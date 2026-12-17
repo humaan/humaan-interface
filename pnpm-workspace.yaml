@@ -26,6 +26,7 @@ minimumReleaseAgeExclude:
   - '@payloadcms/plugin-cloud-storage@3.97.0'
   - '@payloadcms/translations@3.97.0'
   - '@payloadcms/typescript-plugin@3.97.0'
+  - '@payloadcms/ui@3.97.0'
   - payload@3.97.0
 overrides:
   dompurify@<3.3.2: ^3.3.2
